@@ -10,6 +10,10 @@ We hebben afgesproken om eerst de hele website te maken en daarna een audit test
 
 We hebben een loader geïmplementeerd op de website.
 
+### GIF
+
+![image](https://github.com/RayanSp/livingstyleguide-performance/assets/112861261/ebb1808e-f3e7-4aa5-b6aa-9d32c5e2e8d1)
+
 ### CSS
 
 `#preloader{`
