@@ -50,3 +50,11 @@ We hebben aanbevolen gekregen om moderne afbeeldingsformaat te gebruiken voor de
 > Bron: www.drijfveermedia.nl
 
 <img width="700" alt="Scherm­afbeelding 2023-05-11 om 23 21 38" src="https://github.com/RayanSp/livingstyleguide-performance/assets/112861261/6a7ae043-1a9a-46d6-814a-d8f7d22e4254">
+
+## Lazy Loading
+
+lazy loading is een techniek waarmee afbeeldingen en andere inhoud pas worden geladen op het moment dat ze nodig zijn, in plaats van allemaal tegelijk. Dit verbetert de laadtijd van een website en zorgt voor een betere gebruikerservaring - ChatGPT
+
+```html
+<img class="pindas-img" src="/Pinda-versierlsel.webp" loading="lazy" alt="pinda">
+```
